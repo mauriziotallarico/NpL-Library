@@ -1,6 +1,6 @@
 {
   "user": "n0c0d3",
-  "scraped_at": "2026-12-11T20:50:46.839039",
+  "scraped_at": "2026-12-11T21:09:55.347272",
   "libraries": [
     {
       "id": "2404995",
@@ -17,11 +17,12 @@
         },
         {
           "id": "162797021",
-          "title": "A casa mia a casa tua. Ediz. illustrata (Italiano) Copertina rigida – 13 maggio 2020",
-          "author": "",
+          "title": "A casa mia a casa tua. Ediz. illustrata",
+          "author": "Marianne Dubuc",
           "cover": "",
           "url": "https://www.libib.com/u/n0c0d3?solo=162797021",
-          "lib": "2404995"
+          "lib": "2404995",
+          "cover_local": "covers/162797021-ibs.jpg"
         },
         {
           "id": "172086003",
@@ -70,7 +71,7 @@
         },
         {
           "id": "172085958",
-          "title": "baceria di Felice",
+          "title": "La baceria di Felice",
           "author": "Cristiana Soriano",
           "cover": "https://d23tvywehq0xq.cloudfront.net/290ef592bb49a9f0ea246e4e6475def67ad19f1d.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172085958",
@@ -79,7 +80,7 @@
         },
         {
           "id": "159204587",
-          "title": "bacio e addio. Ediz. illustrata",
+          "title": "Un bacio e addio. Ediz. illustrata",
           "author": "Jimmy Liao",
           "cover": "https://d23tvywehq0xq.cloudfront.net/ty98a149b73854f1777fea46cd36929edd.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=159204587",
@@ -88,7 +89,7 @@
         },
         {
           "id": "162796492",
-          "title": "balena della tempesta. Ediz. illustrata",
+          "title": "La balena della tempesta. Ediz. illustrata",
           "author": "Benji Davies",
           "cover": "https://d23tvywehq0xq.cloudfront.net/iw1ab1acc8c92edd1318b2ea484e6d251e.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796492",
@@ -97,16 +98,16 @@
         },
         {
           "id": "156124806",
-          "title": "ballata di Benty Breight. Ediz. a colori",
+          "title": "La ballata di Benty Breight. Ediz. a colori",
           "author": "Davide Panizza",
           "cover": "https://d23tvywehq0xq.cloudfront.net/l70417cd001e3aff4df3d4dec19b23082d.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=156124806",
           "lib": "2404995",
-          "cover_local": "covers/156124806.jpg"
+          "cover_local": "covers/156124806-ibs.jpg"
         },
         {
           "id": "162797024",
-          "title": "ballo da orsi. Ediz. illustrata",
+          "title": "Un ballo da orsi. Ediz. illustrata",
           "author": "Benjamin Chaud",
           "cover": "https://d23tvywehq0xq.cloudfront.net/bm4d1168c107ac2705e3152fdfc56e6466.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162797024",
@@ -133,7 +134,7 @@
         },
         {
           "id": "152282444",
-          "title": "buca. Ediz. a colori",
+          "title": "La buca. Ediz. a colori",
           "author": "Emma Adbåge",
           "cover": "https://d23tvywehq0xq.cloudfront.net/u0ebc39ce5ef772a5edb8cd0f27ca452fe.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152282444",
@@ -160,7 +161,7 @@
         },
         {
           "id": "162797025",
-          "title": "canzone da orsi. Ediz. illustrata",
+          "title": "Una canzone da orsi. Ediz. illustrata",
           "author": "Benjamin Chaud",
           "cover": "https://d23tvywehq0xq.cloudfront.net/x5ed36810f8e095229eb7848ca339ad02f.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162797025",
@@ -178,7 +179,7 @@
         },
         {
           "id": "154362804",
-          "title": "carote malefiche. Ediz. illustrata",
+          "title": "Le carote malefiche. Ediz. illustrata",
           "author": "Aaron Reynolds",
           "cover": "https://d23tvywehq0xq.cloudfront.net/89fd74e8dc8a2c2b5e4e242c976a9e8e74203ce2.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=154362804",
@@ -241,7 +242,7 @@
         },
         {
           "id": "152282432",
-          "title": "circo delle nuvole. Ediz. illustrata",
+          "title": "Il circo delle nuvole. Ediz. illustrata",
           "author": "Gek Tessaro",
           "cover": "https://d23tvywehq0xq.cloudfront.net/9b34aeebf1a3d27dd7382d4307bc430b53.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152282432",
@@ -259,7 +260,7 @@
         },
         {
           "id": "162796526",
-          "title": "colore tutto mio",
+          "title": "Un colore tutto mio",
           "author": "Leo Lionni",
           "cover": "https://d23tvywehq0xq.cloudfront.net/3yd3ded0a0c1357c9eba89f36b2e27699d.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796526",
@@ -322,7 +323,7 @@
         },
         {
           "id": "159423290",
-          "title": "dubbio. Ediz. a colori",
+          "title": "Il dubbio. Ediz. a colori",
           "author": "Silvia Borando",
           "cover": "https://d23tvywehq0xq.cloudfront.net/e0d8a29bd7fcb837d300b15394871acdcbe6f851.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=159423290",
@@ -358,7 +359,7 @@
         },
         {
           "id": "172086049",
-          "title": "gallina che aveva il mal di denti. Ediz. a colori",
+          "title": "La gallina che aveva il mal di denti. Ediz. a colori",
           "author": "Bénédicte Guettier",
           "cover": "https://d23tvywehq0xq.cloudfront.net/c2a12479109b5f824e1e1e29fdc7a91d9b2391ff.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086049",
@@ -372,19 +373,20 @@
           "cover": "https://d23tvywehq0xq.cloudfront.net/wu06eb96ed453d71c9f8c8b4938a3a1583.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=159204574",
           "lib": "2404995",
-          "cover_local": "covers/159204574.jpg"
+          "cover_local": "covers/159204574-ibs.jpg"
         },
         {
           "id": "162796545",
-          "title": "gattino dopo l'altro. Ediz. illustrata",
+          "title": "Un gattino dopo l'altro. Ediz. illustrata",
           "author": "Davide Calì",
           "cover": "",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796545",
-          "lib": "2404995"
+          "lib": "2404995",
+          "cover_local": "covers/162796545-ibs.jpg"
         },
         {
           "id": "162796495",
-          "title": "grande fabbrica delle parole",
+          "title": "La grande fabbrica delle parole",
           "author": "Agnès de Lestrade",
           "cover": "https://d23tvywehq0xq.cloudfront.net/kmf5546db30a06e5d0c69c471636f2a0ed.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796495",
@@ -393,7 +395,7 @@
         },
         {
           "id": "172086064",
-          "title": "grande libro del solletico",
+          "title": "Il grande libro del solletico",
           "author": "Thierry Dedieu",
           "cover": "https://d23tvywehq0xq.cloudfront.net/fp6c3d42566b3dbb4d982c7b3b63f2fcd8.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086064",
@@ -407,11 +409,11 @@
           "cover": "https://d23tvywehq0xq.cloudfront.net/l200824aa6404d6419d1fe9c74a0cbf9d0.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=158857743",
           "lib": "2404995",
-          "cover_local": "covers/158857743.jpg"
+          "cover_local": "covers/158857743-ibs.jpg"
         },
         {
           "id": "158577017",
-          "title": "grande viaggio del piccolo Babbo Natale. Ediz. a colori",
+          "title": "Il grande viaggio del piccolo Babbo Natale. Ediz. a colori",
           "author": "Anu Stohner",
           "cover": "https://d23tvywehq0xq.cloudfront.net/d2ec127433579e53da7157a3769b36658f.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=158577017",
@@ -420,7 +422,7 @@
         },
         {
           "id": "172086069",
-          "title": "gregge. Ediz. multilingue",
+          "title": "Il gregge. Ediz. multilingue",
           "author": "Margarita Del Mazo",
           "cover": "https://d23tvywehq0xq.cloudfront.net/vt00bd2e41c8f0d5210c1980827ceabf43.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086069",
@@ -429,7 +431,7 @@
         },
         {
           "id": "159204481",
-          "title": "grotlyn. Ediz. a colori",
+          "title": "Il grotlyn. Ediz. a colori",
           "author": "Benji Davies",
           "cover": "https://d23tvywehq0xq.cloudfront.net/lj369023e063b9d984cbdb1701fb7d7ca2.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=159204481",
@@ -483,7 +485,7 @@
         },
         {
           "id": "158577039",
-          "title": "isola del nonno. Ediz. illustrata",
+          "title": "L'isola del nonno. Ediz. illustrata",
           "author": "Benji Davies",
           "cover": "https://d23tvywehq0xq.cloudfront.net/8tfa8cbb2e9001259cd8652dc15194d43a.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=158577039",
@@ -492,7 +494,7 @@
         },
         {
           "id": "153918435",
-          "title": "lupo che non amava il Natale. Amico lupo. Ediz. a colori",
+          "title": "Il lupo che non amava il Natale. Amico lupo. Ediz. a colori",
           "author": "Orianne Lallemand",
           "cover": "https://d23tvywehq0xq.cloudfront.net/a43b83db388b66c1c8dbe8ccdfab0fb209.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=153918435",
@@ -501,11 +503,12 @@
         },
         {
           "id": "162796473",
-          "title": "lupo e la zuppa di piselli. Ediz. a colori",
+          "title": "Il lupo e la zuppa di piselli. Ediz. a colori",
           "author": "Françoise Diep",
           "cover": "",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796473",
-          "lib": "2404995"
+          "lib": "2404995",
+          "cover_local": "covers/162796473-ibs.jpg"
         },
         {
           "id": "172086019",
@@ -518,7 +521,7 @@
         },
         {
           "id": "172086052",
-          "title": "mamma è come una casa. Ediz. a colori",
+          "title": "Una mamma è come una casa. Ediz. a colori",
           "author": "Aurore Petit",
           "cover": "https://d23tvywehq0xq.cloudfront.net/zy955b35a7063522ca595587daafbd99a6.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086052",
@@ -545,7 +548,7 @@
         },
         {
           "id": "162796482",
-          "title": "mare di tristezza. Ediz. illustrata",
+          "title": "Un mare di tristezza. Ediz. illustrata",
           "author": "Anna Iudica",
           "cover": "https://d23tvywehq0xq.cloudfront.net/n4c1217fb237b53be942aa51d7274ce5ea.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796482",
@@ -554,7 +557,7 @@
         },
         {
           "id": "158857665",
-          "title": "meraviglioso Cicciapelliccia",
+          "title": "Il meraviglioso Cicciapelliccia",
           "author": "Beatrice Alemagna",
           "cover": "https://d23tvywehq0xq.cloudfront.net/8u24c701ea308dda1f5854cb8c469f2c0a.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=158857665",
@@ -581,7 +584,7 @@
         },
         {
           "id": "172072567",
-          "title": "mondo a testa in giù. Ediz. a colori",
+          "title": "Il mondo a testa in giù. Ediz. a colori",
           "author": "Mario Ramos",
           "cover": "https://d23tvywehq0xq.cloudfront.net/ea80579cd635de6414cea62516c9473431a8a79d.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172072567",
@@ -590,7 +593,7 @@
         },
         {
           "id": "162796502",
-          "title": "montagna di libri più alta del mondo. Ediz. a colori",
+          "title": "La montagna di libri più alta del mondo. Ediz. a colori",
           "author": "Rocio Bonilla",
           "cover": "https://d23tvywehq0xq.cloudfront.net/mhaa637fe81a1d7c4b1a4d952456a0a2fa.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=162796502",
@@ -599,7 +602,7 @@
         },
         {
           "id": "152872874",
-          "title": "mostro che amava le storie. Ediz. illustrata",
+          "title": "Il mostro che amava le storie. Ediz. illustrata",
           "author": "Sabine De Greef",
           "cover": "https://d23tvywehq0xq.cloudfront.net/sr5397a7fdfee152f08d2ecc17079d360a.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152872874",
@@ -608,7 +611,7 @@
         },
         {
           "id": "172085978",
-          "title": "mucca Moka fa un bel sogno",
+          "title": "La mucca Moka fa un bel sogno",
           "author": "Agostino Traini",
           "cover": "https://d23tvywehq0xq.cloudfront.net/w8e5464461e9ce34e51e73ec2d07cf4e78.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172085978",
@@ -661,15 +664,6 @@
           "cover_local": "covers/159204543.jpg"
         },
         {
-          "id": "152894555",
-          "title": "Non è una buona idea! Ediz. illustrata",
-          "author": "Mo Willems",
-          "cover": "https://d23tvywehq0xq.cloudfront.net/wo2af4afe3f29db42f35be5fffb2832648.jpg",
-          "url": "https://www.libib.com/u/n0c0d3?solo=152894555",
-          "lib": "2404995",
-          "cover_local": "covers/152894555.jpg"
-        },
-        {
           "id": "152425796",
           "title": "Non ho fatto i compiti perché.... Ediz. illustrata",
           "author": "Davide Calì",
@@ -686,6 +680,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=161978033",
           "lib": "2404995",
           "cover_local": "covers/161978033.jpg"
+        },
+        {
+          "id": "152894555",
+          "title": "Non è una buona idea! Ediz. illustrata",
+          "author": "Mo Willems",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/wo2af4afe3f29db42f35be5fffb2832648.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=152894555",
+          "lib": "2404995",
+          "cover_local": "covers/152894555.jpg"
         },
         {
           "id": "152282370",
@@ -707,7 +710,7 @@
         },
         {
           "id": "152282112",
-          "title": "onda. Ediz. illustrata",
+          "title": "L'onda. Ediz. illustrata",
           "author": "Suzy Lee",
           "cover": "https://d23tvywehq0xq.cloudfront.net/6j06d42280c32823655e58042e8fe415bb.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152282112",
@@ -725,12 +728,21 @@
         },
         {
           "id": "152282329",
-          "title": "palloncino rosso",
+          "title": "Il palloncino rosso",
           "author": "Kazuaki Yamada",
           "cover": "https://d23tvywehq0xq.cloudfront.net/6oa7718e6d3162383854bf44272ed23235.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152282329",
           "lib": "2404995",
-          "cover_local": "covers/152282329.jpg"
+          "cover_local": "covers/152282329-ibs.jpg"
+        },
+        {
+          "id": "152894535",
+          "title": "Papà sulla luna. Ediz. a colori",
+          "author": "Adrien Albert",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/ng0617c76e361ff3488b4a394f8f917fd8.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=152894535",
+          "lib": "2404995",
+          "cover_local": "covers/152894535.jpg"
         },
         {
           "id": "155952324",
@@ -751,15 +763,6 @@
           "cover_local": "covers/152425803.jpg"
         },
         {
-          "id": "152894535",
-          "title": "Papà sulla luna. Ediz. a colori",
-          "author": "Adrien Albert",
-          "cover": "https://d23tvywehq0xq.cloudfront.net/ng0617c76e361ff3488b4a394f8f917fd8.jpg",
-          "url": "https://www.libib.com/u/n0c0d3?solo=152894535",
-          "lib": "2404995",
-          "cover_local": "covers/152894535.jpg"
-        },
-        {
           "id": "158577052",
           "title": "Pastelli alla riscossa. Ediz. a colori",
           "author": "Daywalt Drew",
@@ -770,7 +773,7 @@
         },
         {
           "id": "152425806",
-          "title": "pesce è un pesce",
+          "title": "Un pesce è un pesce",
           "author": "Leo Lionni",
           "cover": "https://d23tvywehq0xq.cloudfront.net/2e89e2a0d3db966523ac618bd97001900b.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152425806",
@@ -779,12 +782,12 @@
         },
         {
           "id": "172086053",
-          "title": "Pigiama party. Isadora Moon (Italiano) Copertina flessibile – 16 aprile 2019",
+          "title": "Pigiama party. Isadora Moon",
           "author": "Harriet Muncaster",
           "cover": "https://d23tvywehq0xq.cloudfront.net/v7d6439f79ad36a9e708cb22f43c0733a1.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086053",
           "lib": "2404995",
-          "cover_local": "covers/172086053.jpg"
+          "cover_local": "covers/172086053-ibs.jpg"
         },
         {
           "id": "155952328",
@@ -793,11 +796,11 @@
           "cover": "https://d23tvywehq0xq.cloudfront.net/gt91236cc79752ea16da04d87b260e6768.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=155952328",
           "lib": "2404995",
-          "cover_local": "covers/155952328.jpg"
+          "cover_local": "covers/155952328-ibs.jpg"
         },
         {
           "id": "172086048",
-          "title": "principessa ribelle",
+          "title": "La principessa ribelle",
           "author": "Anna Kemp",
           "cover": "https://d23tvywehq0xq.cloudfront.net/szbe4b66471cec8ae6931c851395b1ec70.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086048",
@@ -815,7 +818,7 @@
         },
         {
           "id": "152760116",
-          "title": "punto. Ediz. a colori",
+          "title": "Il punto. Ediz. a colori",
           "author": "Peter H. Reynolds",
           "cover": "https://d23tvywehq0xq.cloudfront.net/xz986aeb486bb142802077dbc1603642c2.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152760116",
@@ -824,7 +827,7 @@
         },
         {
           "id": "159423293",
-          "title": "puzzetta della buonanotte. Ediz. a colori",
+          "title": "La puzzetta della buonanotte. Ediz. a colori",
           "author": "Mark Sommerset",
           "cover": "https://d23tvywehq0xq.cloudfront.net/e746bc29a67933dec707bb8ca25bfd65fdd777a3.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=159423293",
@@ -860,7 +863,7 @@
         },
         {
           "id": "172086042",
-          "title": "richiamo della palude. Ediz. illustrata",
+          "title": "Il richiamo della palude. Ediz. illustrata",
           "author": "Davide Calì",
           "cover": "https://d23tvywehq0xq.cloudfront.net/vx358af1c895660522a80cb3f9552f6706.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=172086042",
@@ -874,7 +877,7 @@
           "cover": "https://d23tvywehq0xq.cloudfront.net/6if9d2f5340169b34a33276476c1c00973.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152872941",
           "lib": "2404995",
-          "cover_local": "covers/152872941.jpg"
+          "cover_local": "covers/152872941-ibs.jpg"
         },
         {
           "id": "172085968",
@@ -887,7 +890,7 @@
         },
         {
           "id": "152894559",
-          "title": "sasso dal cielo. Ediz. a colori",
+          "title": "Il sasso dal cielo. Ediz. a colori",
           "author": "Jon Klassen",
           "cover": "https://d23tvywehq0xq.cloudfront.net/9517f31a45da584f1d5448bdbb500cfb73efe309.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152894559",
@@ -941,7 +944,7 @@
         },
         {
           "id": "152282470",
-          "title": "storia dell'arte. Ediz. a colori",
+          "title": "La storia dell'arte. Ediz. a colori",
           "author": "Sarah Courtauld",
           "cover": "https://d23tvywehq0xq.cloudfront.net/ob413af82448013ed3c67f2f811b12bdee.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152282470",
@@ -950,7 +953,7 @@
         },
         {
           "id": "159204559",
-          "title": "strano caso del grande coniglio. Ediz. a colori",
+          "title": "Lo strano caso del grande coniglio. Ediz. a colori",
           "author": "Ramona Badescu",
           "cover": "https://d23tvywehq0xq.cloudfront.net/fja6c5b5e934e9a271dcd4767d33d5cf2d.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=159204559",
@@ -976,6 +979,15 @@
           "cover_local": "covers/152282353.jpg"
         },
         {
+          "id": "158857680",
+          "title": "T-Veg. La storia di un dinosauro vegetariano. Ediz. illustrata",
+          "author": "Smriti Prasadam-Halls",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/c6edd73735b072eee6d263596c93c060ff.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=158857680",
+          "lib": "2404995",
+          "cover_local": "covers/158857680.jpg"
+        },
+        {
           "id": "159204577",
           "title": "Ti chiamerò papà. Ediz. a colori",
           "author": "Daishu Ma",
@@ -995,7 +1007,7 @@
         },
         {
           "id": "161933991",
-          "title": "top del top. Ediz. a colori",
+          "title": "Il top del top. Ediz. a colori",
           "author": "Beatrice Alemagna",
           "cover": "https://d23tvywehq0xq.cloudfront.net/810109820c40b4ce44ec13d91e3399fef27daba0.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=161933991",
@@ -1008,7 +1020,8 @@
           "author": "Jory John",
           "cover": "",
           "url": "https://www.libib.com/u/n0c0d3?solo=152894597",
-          "lib": "2404995"
+          "lib": "2404995",
+          "cover_local": "covers/152894597-ibs.jpg"
         },
         {
           "id": "158577036",
@@ -1029,17 +1042,8 @@
           "cover_local": "covers/172086066.jpg"
         },
         {
-          "id": "158857680",
-          "title": "T-Veg. La storia di un dinosauro vegetariano. Ediz. illustrata",
-          "author": "Smriti Prasadam-Halls",
-          "cover": "https://d23tvywehq0xq.cloudfront.net/c6edd73735b072eee6d263596c93c060ff.jpg",
-          "url": "https://www.libib.com/u/n0c0d3?solo=158857680",
-          "lib": "2404995",
-          "cover_local": "covers/158857680.jpg"
-        },
-        {
           "id": "152894550",
-          "title": "uccelli",
+          "title": "Gli uccelli",
           "author": "Germano Zullo",
           "cover": "https://d23tvywehq0xq.cloudfront.net/iz77da245cd91b4861e909c805086413cf.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152894550",
@@ -1048,7 +1052,7 @@
         },
         {
           "id": "152513323",
-          "title": "unicorni non amano gli arcobaleni. Ediz. a colori: 1",
+          "title": "Gli unicorni non amano gli arcobaleni. Ediz. a colori",
           "author": "Emma Adams",
           "cover": "https://d23tvywehq0xq.cloudfront.net/1597cc234e65d757b01cfe6937ade9ef1d3e71dd.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152513323",
@@ -1057,7 +1061,7 @@
         },
         {
           "id": "152038500",
-          "title": "unicorNo! Ediz. a colori",
+          "title": "L'unicorNo! Ediz. a colori",
           "author": "Marc-Uwe Kling",
           "cover": "https://d23tvywehq0xq.cloudfront.net/d7f6d293e4e76916418f265f378b2b5e30.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152038500",
@@ -1075,7 +1079,7 @@
         },
         {
           "id": "153918418",
-          "title": "vendetta di Cornabicorna. Ediz. illustrata",
+          "title": "La vendetta di Cornabicorna. Ediz. illustrata",
           "author": "Magali Bonniol",
           "cover": "https://d23tvywehq0xq.cloudfront.net/hn09b59738a000a4f4496d04c1564e04a4.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=153918418",
@@ -1116,7 +1120,7 @@
           "cover": "https://d23tvywehq0xq.cloudfront.net/v328ea28e2ba202d3c63f8e023eab98465.jpg",
           "url": "https://www.libib.com/u/n0c0d3?solo=152292501",
           "lib": "2404995",
-          "cover_local": "covers/152292501.jpg"
+          "cover_local": "covers/152292501-ibs.jpg"
         },
         {
           "id": "152425785",
