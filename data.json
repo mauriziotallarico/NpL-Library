@@ -1,6 +1,6 @@
 {
   "user": "n0c0d3",
-  "scraped_at": "2026-10-13T12:44:27.298520",
+  "scraped_at": "2026-12-11T20:50:46.839039",
   "libraries": [
     {
       "id": "2404995",
@@ -22,6 +22,15 @@
           "cover": "",
           "url": "https://www.libib.com/u/n0c0d3?solo=162797021",
           "lib": "2404995"
+        },
+        {
+          "id": "172086003",
+          "title": "ABC d'arte. Lettere nascoste nei quadri. Ediz. illustrata",
+          "author": "Anne Guéry",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/9e9983842725533845e66d132b9498713a.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086003",
+          "lib": "2404995",
+          "cover_local": "covers/172086003.jpg"
         },
         {
           "id": "159204591",
@@ -60,6 +69,15 @@
           "cover_local": "covers/152760159.jpg"
         },
         {
+          "id": "172085958",
+          "title": "baceria di Felice",
+          "author": "Cristiana Soriano",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/290ef592bb49a9f0ea246e4e6475def67ad19f1d.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085958",
+          "lib": "2404995",
+          "cover_local": "covers/172085958.jpg"
+        },
+        {
           "id": "159204587",
           "title": "bacio e addio. Ediz. illustrata",
           "author": "Jimmy Liao",
@@ -96,6 +114,15 @@
           "cover_local": "covers/162797024.jpg"
         },
         {
+          "id": "172086045",
+          "title": "Bee bee la pecora astuta. Ediz. illustrata",
+          "author": "Mark Sommerset",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/y9c84124f9e36f600f6470462cb0673966.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086045",
+          "lib": "2404995",
+          "cover_local": "covers/172086045.jpg"
+        },
+        {
           "id": "158576996",
           "title": "Bosch. L'avventura magica del giovane artista, il berretto, lo zaino e la palla.... Ediz. a colori",
           "author": "Thé Tjong-Khing",
@@ -112,6 +139,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=152282444",
           "lib": "2404995",
           "cover_local": "covers/152282444.jpg"
+        },
+        {
+          "id": "172086056",
+          "title": "Buongiorno Babbo Natale. Ediz. a colori",
+          "author": "Matthieu Maudet",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/ho3995194f832b4e4a66ed1b2d9d2bb2cb.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086056",
+          "lib": "2404995",
+          "cover_local": "covers/172086056.jpg"
         },
         {
           "id": "156201521",
@@ -276,6 +312,15 @@
           "cover_local": "covers/159423296.jpg"
         },
         {
+          "id": "172085997",
+          "title": "Dai papà! Ediz. a colori",
+          "author": "Matthieu Maudet",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/caaf9a8d11ba821d4fcc466620a4097df2ab6721.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085997",
+          "lib": "2404995",
+          "cover_local": "covers/172085997.jpg"
+        },
+        {
           "id": "159423290",
           "title": "dubbio. Ediz. a colori",
           "author": "Silvia Borando",
@@ -312,6 +357,15 @@
           "cover_local": "covers/152583583.jpg"
         },
         {
+          "id": "172086049",
+          "title": "gallina che aveva il mal di denti. Ediz. a colori",
+          "author": "Bénédicte Guettier",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/c2a12479109b5f824e1e1e29fdc7a91d9b2391ff.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086049",
+          "lib": "2404995",
+          "cover_local": "covers/172086049.jpg"
+        },
+        {
           "id": "159204574",
           "title": "Gatti come noi (mi manchi, dove sei?)",
           "author": "Jimmy Liao",
@@ -338,6 +392,15 @@
           "cover_local": "covers/162796495.jpg"
         },
         {
+          "id": "172086064",
+          "title": "grande libro del solletico",
+          "author": "Thierry Dedieu",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/fp6c3d42566b3dbb4d982c7b3b63f2fcd8.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086064",
+          "lib": "2404995",
+          "cover_local": "covers/172086064.jpg"
+        },
+        {
           "id": "158857743",
           "title": "Grande libro delle domande e risposte",
           "author": "",
@@ -354,6 +417,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=158577017",
           "lib": "2404995",
           "cover_local": "covers/158577017.jpg"
+        },
+        {
+          "id": "172086069",
+          "title": "gregge. Ediz. multilingue",
+          "author": "Margarita Del Mazo",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/vt00bd2e41c8f0d5210c1980827ceabf43.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086069",
+          "lib": "2404995",
+          "cover_local": "covers/172086069.jpg"
         },
         {
           "id": "159204481",
@@ -436,6 +508,42 @@
           "lib": "2404995"
         },
         {
+          "id": "172086019",
+          "title": "Magico ciuf ciuf. Ediz. illustrata",
+          "author": "Donata Montanari",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/6eb0aec0c0c013ec0031a28dbca97c1b4fe610d8.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086019",
+          "lib": "2404995",
+          "cover_local": "covers/172086019.jpg"
+        },
+        {
+          "id": "172086052",
+          "title": "mamma è come una casa. Ediz. a colori",
+          "author": "Aurore Petit",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/zy955b35a7063522ca595587daafbd99a6.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086052",
+          "lib": "2404995",
+          "cover_local": "covers/172086052.jpg"
+        },
+        {
+          "id": "172085986",
+          "title": "Mancopersogno. Ediz. a colori",
+          "author": "Beatrice Alemagna",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/lv17574a88c77a69ba0c50090d8297f8ef.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085986",
+          "lib": "2404995",
+          "cover_local": "covers/172085986.jpg"
+        },
+        {
+          "id": "172086000",
+          "title": "Mangerei volentieri un bambino. Ediz. illustrata",
+          "author": "Dorothée de Monfreid",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/xua85a156fc3c37519e92a5f2268de9ad1.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086000",
+          "lib": "2404995",
+          "cover_local": "covers/172086000.jpg"
+        },
+        {
           "id": "162796482",
           "title": "mare di tristezza. Ediz. illustrata",
           "author": "Anna Iudica",
@@ -463,6 +571,24 @@
           "cover_local": "covers/152282397.jpg"
         },
         {
+          "id": "172086058",
+          "title": "Mi piacciono gli incubi",
+          "author": "Séverine Vidal",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/95ca96da9d10206b2a3a9b9f10f4ea86b91b10ab.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086058",
+          "lib": "2404995",
+          "cover_local": "covers/172086058.jpg"
+        },
+        {
+          "id": "172072567",
+          "title": "mondo a testa in giù. Ediz. a colori",
+          "author": "Mario Ramos",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/ea80579cd635de6414cea62516c9473431a8a79d.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172072567",
+          "lib": "2404995",
+          "cover_local": "covers/172072567.jpg"
+        },
+        {
           "id": "162796502",
           "title": "montagna di libri più alta del mondo. Ediz. a colori",
           "author": "Rocio Bonilla",
@@ -479,6 +605,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=152872874",
           "lib": "2404995",
           "cover_local": "covers/152872874.jpg"
+        },
+        {
+          "id": "172085978",
+          "title": "mucca Moka fa un bel sogno",
+          "author": "Agostino Traini",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/w8e5464461e9ce34e51e73ec2d07cf4e78.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085978",
+          "lib": "2404995",
+          "cover_local": "covers/172085978.jpg"
         },
         {
           "id": "154362799",
@@ -562,6 +697,15 @@
           "cover_local": "covers/152282370.jpg"
         },
         {
+          "id": "172086051",
+          "title": "Oh, quante cose vedrai! Ediz. illustrata",
+          "author": "Dr. Seuss",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/jxbc8cededc02edfe390df323a9441bafa.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086051",
+          "lib": "2404995",
+          "cover_local": "covers/172086051.jpg"
+        },
+        {
           "id": "152282112",
           "title": "onda. Ediz. illustrata",
           "author": "Suzy Lee",
@@ -569,6 +713,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=152282112",
           "lib": "2404995",
           "cover_local": "covers/152282112.jpg"
+        },
+        {
+          "id": "172085961",
+          "title": "Paese che vai, mercato che trovi",
+          "author": "Maria Bakhareva",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/3ddce914853c863e27f1c5dfa844838f59dc66c6.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085961",
+          "lib": "2404995",
+          "cover_local": "covers/172085961.jpg"
         },
         {
           "id": "152282329",
@@ -625,6 +778,15 @@
           "cover_local": "covers/152425806.jpg"
         },
         {
+          "id": "172086053",
+          "title": "Pigiama party. Isadora Moon (Italiano) Copertina flessibile – 16 aprile 2019",
+          "author": "Harriet Muncaster",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/v7d6439f79ad36a9e708cb22f43c0733a1.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086053",
+          "lib": "2404995",
+          "cover_local": "covers/172086053.jpg"
+        },
+        {
           "id": "155952328",
           "title": "Posso essere tutto! Ediz. illustrata",
           "author": "Jerry Spinelli",
@@ -632,6 +794,24 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=155952328",
           "lib": "2404995",
           "cover_local": "covers/155952328.jpg"
+        },
+        {
+          "id": "172086048",
+          "title": "principessa ribelle",
+          "author": "Anna Kemp",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/szbe4b66471cec8ae6931c851395b1ec70.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086048",
+          "lib": "2404995",
+          "cover_local": "covers/172086048.jpg"
+        },
+        {
+          "id": "172086039",
+          "title": "Prosciutto e uova verdi",
+          "author": "Dr. Seuss",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/wt6b2559ae53babfe7bc79e0040c71eb32.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086039",
+          "lib": "2404995",
+          "cover_local": "covers/172086039.jpg"
         },
         {
           "id": "152760116",
@@ -652,6 +832,15 @@
           "cover_local": "covers/159423293.jpg"
         },
         {
+          "id": "172086031",
+          "title": "Quando avevo paura del buio. Ediz. illustrata",
+          "author": "Mireille Allancé",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/ir365daa778e9706d08aa45b303c34a7b1.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086031",
+          "lib": "2404995",
+          "cover_local": "covers/172086031.jpg"
+        },
+        {
           "id": "153918412",
           "title": "QUANDO CORNABICORNA ERA PICCOLA",
           "author": "Magali Bonniol",
@@ -670,6 +859,15 @@
           "cover_local": "covers/162796484.jpg"
         },
         {
+          "id": "172086042",
+          "title": "richiamo della palude. Ediz. illustrata",
+          "author": "Davide Calì",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/vx358af1c895660522a80cb3f9552f6706.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086042",
+          "lib": "2404995",
+          "cover_local": "covers/172086042.jpg"
+        },
+        {
           "id": "152872941",
           "title": "Roar! come diventare un leone",
           "author": "Jon Agee",
@@ -677,6 +875,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=152872941",
           "lib": "2404995",
           "cover_local": "covers/152872941.jpg"
+        },
+        {
+          "id": "172085968",
+          "title": "Sam e Dave scavano una buca",
+          "author": "Mac Barnett",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/iw3aa79f853e1282685c46f76672a6fb40.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085968",
+          "lib": "2404995",
+          "cover_local": "covers/172085968.jpg"
         },
         {
           "id": "152894559",
@@ -697,6 +904,24 @@
           "cover_local": "covers/159140751.jpg"
         },
         {
+          "id": "172086023",
+          "title": "Siamo in un libro! Reginald e Tina",
+          "author": "Mo Willems",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/1w47afc5a4d1f12ef2850acc23d4a59d9c.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086023",
+          "lib": "2404995",
+          "cover_local": "covers/172086023.jpg"
+        },
+        {
+          "id": "172085981",
+          "title": "Signorina Si-salvi-chi-può. Ediz. illustrata",
+          "author": "Philippe Corentin",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/rgaaed8589407407ee58dba83895190b78.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172085981",
+          "lib": "2404995",
+          "cover_local": "covers/172085981.jpg"
+        },
+        {
           "id": "159204583",
           "title": "Sono io il più bello!",
           "author": "Mario Ramos",
@@ -704,6 +929,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=159204583",
           "lib": "2404995",
           "cover_local": "covers/159204583.jpg"
+        },
+        {
+          "id": "172086047",
+          "title": "Sono io il più forte! Ediz. illustrata",
+          "author": "Mario Ramos",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/rte1236d1d4f529d71aea57f20edd33b1a.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086047",
+          "lib": "2404995",
+          "cover_local": "covers/172086047.jpg"
         },
         {
           "id": "152282470",
@@ -751,6 +985,15 @@
           "cover_local": "covers/159204577.jpg"
         },
         {
+          "id": "172086026",
+          "title": "Ti ricordi, papà? Ediz. a colori",
+          "author": "Marco Balzano",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/b153bc7fe08cb5022200ff893cf613a030532a20.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086026",
+          "lib": "2404995",
+          "cover_local": "covers/172086026.jpg"
+        },
+        {
           "id": "161933991",
           "title": "top del top. Ediz. a colori",
           "author": "Beatrice Alemagna",
@@ -775,6 +1018,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=158577036",
           "lib": "2404995",
           "cover_local": "covers/158577036.jpg"
+        },
+        {
+          "id": "172086066",
+          "title": "Tutino e l'albero. Ediz. illustrata",
+          "author": "Lorenzo Clerici",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/ky7495f399fb7be15204aaddac82690508.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086066",
+          "lib": "2404995",
+          "cover_local": "covers/172086066.jpg"
         },
         {
           "id": "158857680",
@@ -838,6 +1090,15 @@
           "url": "https://www.libib.com/u/n0c0d3?solo=159204477",
           "lib": "2404995",
           "cover_local": "covers/159204477.jpg"
+        },
+        {
+          "id": "172086060",
+          "title": "Virginia Wolf. La bambina con il lupo dentro",
+          "author": "Kyo MacLear",
+          "cover": "https://d23tvywehq0xq.cloudfront.net/xb01479ee2fb7647828bf692467098643e.jpg",
+          "url": "https://www.libib.com/u/n0c0d3?solo=172086060",
+          "lib": "2404995",
+          "cover_local": "covers/172086060.jpg"
         },
         {
           "id": "152038475",
